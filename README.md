@@ -15,7 +15,8 @@ El sitio busca dar a conocer el club, mostrar sus actividades y facilitar el con
 
 ## Sitio publicado
 
-Pendiente: URL de GitHub Pages.
+- Sitio: https://jorgelinarotondo.github.io/TrabajoFinal_GuidayRotondo/
+- Repositorio: https://github.com/Jorgelinarotondo/TrabajoFinal_GuidayRotondo
 
 ## Tecnologías
 
