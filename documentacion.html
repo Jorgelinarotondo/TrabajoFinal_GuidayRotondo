@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentación del sistema de diseño · Argentino Juvenil Club</title>
+  <meta name="description" content="Documentación del sistema de diseño del sitio del Argentino Juvenil Club: el caso, la referencia analizada, las variables, los componentes y las decisiones técnicas.">
+  <link rel="icon" href="img/escudo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@500;700&display=swap">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= ENCABEZADO ================= -->
+  <header class="header">
+    <div class="header__interior contenedor">
+      <a class="header__marca" href="index.html">
+        <img class="header__escudo" src="img/logo.jpg" alt="" width="56" height="55">
+        <span class="header__nombre">Argentino Juvenil Club</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <ul class="header__lista">
+          <li><a class="item-nav" href="index.html#institucion">Institución</a></li>
+          <li><a class="item-nav" href="index.html#actividades">Actividades</a></li>
+          <li><a class="item-nav" href="index.html#futbol">Fútbol</a></li>
+          <li><a class="item-nav" href="index.html#noticias">Noticias</a></li>
+          <li><a class="item-nav" href="index.html#contacto">Contacto</a></li>
+          <li><a class="item-nav" href="documentacion.html" aria-current="page">Documentación</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn header__accion" href="index.html#asociate">Asociate</a>
+    </div>
+  </header>
+
+
+  <main id="contenido">
+
+    <!-- ================= PORTADA DE LA DOCUMENTACIÓN ================= -->
+    <section class="doc-portada" aria-labelledby="titulo-documentacion">
+      <div class="contenedor grilla">
+        <div class="doc-portada__texto">
+          <p class="etiqueta etiqueta--destacada">Sistema de diseño</p>
+          <h1 class="doc-portada__titulo" id="titulo-documentacion">Documentación</h1>
+          <p>Cómo está pensado y construido el sitio del Argentino Juvenil Club: para quién es, qué variables y componentes usa y por qué.</p>
+        </div>
+
+        <nav class="doc-indice" aria-label="Contenido de la documentación">
+          <ul class="doc-indice__lista" role="list">
+            <li><a class="item-nav" href="#caso">a) Sobre el caso</a></li>
+            <li><a class="item-nav" href="#referencia">b) Análisis de referencia</a></li>
+            <li><a class="item-nav" href="#variables">c) Variables</a></li>
+            <li><a class="item-nav" href="#componentes">d) Componentes</a></li>
+            <li><a class="item-nav" href="#decisiones">e) Decisiones técnicas</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+
+    <!-- ================= A) SOBRE EL CASO ================= -->
+    <section class="doc-seccion" id="caso" aria-labelledby="titulo-caso">
+      <div class="contenedor grilla">
+        <h2 class="titulo-seccion" id="titulo-caso">a) Sobre el caso</h2>
+
+        <div class="doc-columnas">
+          <article class="doc-bloque">
+            <h3>La organización</h3>
+            <p>El Argentino Juvenil Club se fundó el 10 de febrero de 1946 en City Bell, en la casa de la Asociación de Jóvenes Cristianos, de la que conservó las siglas A.J.C. Es conocido por su fútbol, por sus bailes de 1948 a 1955 y por su vida cultural, y fue el primer club de La Plata con escuela de fútbol para chicas. Hoy tiene tres lugares (la sede de Cantilo y 19, el campo de deportes de 460 y 18 y el predio de 21A) y más de 800 personas que participan cada semana.</p>
+          </article>
+          <article class="doc-bloque">
+            <h3>El público</h3>
+            <p>Un público amplio y familiar de City Bell y alrededores: chicos, adolescentes, jóvenes y adultos interesados en el deporte, la recreación y la cultura, y familias y vecinos que buscan un espacio de encuentro.</p>
+          </article>
+          <article class="doc-bloque">
+            <h3>El objetivo</h3>
+            <p>Crear la primera plataforma digital del club: darlo a conocer, mostrar sus actividades, reunir la información en un solo lugar y facilitar que se sumen nuevos socios y participantes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= B) ANÁLISIS DE REFERENCIA ================= -->
+    <section class="doc-seccion" id="referencia" aria-labelledby="titulo-referencia">
+      <div class="contenedor grilla">
+        <h2 class="titulo-seccion" id="titulo-referencia">b) Análisis de referencia</h2>
+
+        <figure class="doc-figura">
+          <img src="img/referencias.jpg" alt="Collage de referencias: la portada de una academia de fútbol juvenil en azul y amarillo, un portal de noticias deportivas y el sitio de un gimnasio" width="995" height="219">
+          <figcaption>Las referencias visuales que juntamos para diseñar el sistema.</figcaption>
+        </figure>
+
+        <div class="doc-columnas">
+          <article class="doc-bloque">
+            <h3>Qué analizamos</h3>
+            <p>Para diseñar el sistema juntamos referencias de sitios deportivos: la portada de una academia de fútbol juvenil (Premier Athletics), un portal de noticias deportivas, el sitio de un gimnasio (FitMore) y la página de un evento deportivo (Athlete Showcase).</p>
+            <p>Además analizamos en detalle <a href="https://estudiantesdelaplata.com">el sitio oficial de Estudiantes de La Plata</a>, un club de la misma ciudad con un público parecido. Su paleta está declarada como variables con los colores del club (<code>--edlp-rojo</code> #E41815, <code>--edlp-tinta</code> #111111) y usa dos tipografías: Archivo para el texto y Archivo Black para los títulos.</p>
+          </article>
+          <article class="doc-bloque">
+            <h3>Qué aprendimos</h3>
+            <ul>
+              <li>Pocos colores, títulos grandes en mayúsculas y componentes que se repiten le dan una identidad fuerte al sitio.</li>
+              <li>Una foto grande de chicos jugando presenta al club mejor que un texto.</li>
+              <li>Unos pocos números grandes cuentan rápido qué es la institución.</li>
+              <li>Las noticias se reconocen de un vistazo con una etiqueta de categoría y la fecha.</li>
+              <li>En celular hay que cuidar los títulos grandes: en el sitio de Estudiantes la palabra "SOCIOS" queda cortada.</li>
+            </ul>
+          </article>
+          <article class="doc-bloque">
+            <h3>Qué tomamos para nuestro sistema</h3>
+            <ul>
+              <li>De la academia de fútbol: la combinación de azul y amarillo, el botón amarillo, la portada con fotos de chicos jugando y la fila de números (El club en números).</li>
+              <li>Del evento deportivo: los títulos en una tipografía angosta y en mayúsculas (Oswald) y las tarjetas con foto y bordes redondeados.</li>
+              <li>Del portal de noticias y del gimnasio: las grillas de tarjetas con foto para noticias y actividades, y los bloques de llamado a la acción, como "Sumate al club".</li>
+              <li>Del análisis de Estudiantes: las variables en <code>:root</code>, la etiqueta y la fecha en cada noticia, y el botón "Asociate" en el encabezado fijo.</li>
+            </ul>
+            <p>Lo que hicimos distinto: un sitio más simple, centrado en las actividades y la comunidad del club, con títulos que entran completos en celular.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= C) VARIABLES DEL SISTEMA ================= -->
+    <section class="doc-seccion" id="variables" aria-labelledby="titulo-variables">
+      <div class="contenedor grilla">
+        <h2 class="titulo-seccion" id="titulo-variables">c) Variables del sistema</h2>
+        <p class="doc-texto">Todas están declaradas en <code>:root</code>, al principio de <code>css/estilos.css</code>. El resto del CSS usa solo estas variables.</p>
+
+        <h3 class="doc-subtitulo">Colores</h3>
+        <ul class="muestras" role="list">
+          <li class="muestra">
+            <div class="muestra-color muestra-color--azul"></div>
+            <p class="muestra__nombre"><code>--color-azul</code><br>#0F2045 · principal</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--amarillo"></div>
+            <p class="muestra__nombre"><code>--color-amarillo</code><br>#FDF908 · acento</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--blanco"></div>
+            <p class="muestra__nombre"><code>--color-blanco</code><br>#FFFFFF</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--azul-oscuro"></div>
+            <p class="muestra__nombre"><code>--color-azul-oscuro</code><br>#172033 · texto</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--gris-claro"></div>
+            <p class="muestra__nombre"><code>--color-gris-claro</code><br>#F5F5F7 · fondo</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--celeste"></div>
+            <p class="muestra__nombre"><code>--color-celeste</code><br>7% de azul + blanco · tarjetas</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--gris"></div>
+            <p class="muestra__nombre"><code>--color-gris</code><br>14% de azul + gris claro · etiquetas</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra-color muestra-color--texto-suave"></div>
+            <p class="muestra__nombre"><code>--color-texto-suave</code><br>80% de azul oscuro · textos secundarios</p>
+          </li>
+        </ul>
+
+        <h3 class="doc-subtitulo">Tipografía</h3>
+        <div class="doc-columnas">
+          <div class="doc-bloque">
+            <p class="muestra-fuente muestra-fuente--titulos">Oswald</p>
+            <p class="muestra__nombre"><code>--fuente-titulos</code> · títulos, menú y etiquetas</p>
+          </div>
+          <div class="doc-bloque">
+            <p class="muestra-fuente muestra-fuente--texto">Montserrat</p>
+            <p class="muestra__nombre"><code>--fuente-texto</code> · textos y botones</p>
+          </div>
+        </div>
+
+        <ul class="escala-texto" role="list">
+          <li class="escala-texto__item">
+            <p class="muestra-texto muestra-texto--display">Display</p>
+            <p class="muestra__nombre"><code>--texto-display</code> · 64px (40px en celular)</p>
+          </li>
+          <li class="escala-texto__item">
+            <p class="muestra-texto muestra-texto--grande">Grande</p>
+            <p class="muestra__nombre"><code>--texto-grande</code> · 32px (26px en celular)</p>
+          </li>
+          <li class="escala-texto__item">
+            <p class="muestra-texto muestra-texto--base">Base</p>
+            <p class="muestra__nombre"><code>--texto-base</code> · 20px (18px en celular)</p>
+          </li>
+          <li class="escala-texto__item">
+            <p class="muestra-texto muestra-texto--pequeno">Pequeño</p>
+            <p class="muestra__nombre"><code>--texto-pequeno</code> · 16px</p>
+          </li>
+        </ul>
+
+        <table class="doc-tabla">
+          <caption>Pesos, interlineado y separación de letras</caption>
+          <thead>
+            <tr><th scope="col">Variable</th><th scope="col">Valor</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>--peso-medio</code> / <code>--peso-semibold</code> / <code>--peso-bold</code></td><td>500 / 600 / 700</td></tr>
+            <tr><td><code>--interlineado-ajustado</code> / <code>--interlineado-titulos</code></td><td>1 / 1.1</td></tr>
+            <tr><td><code>--interlineado-compacto</code> / <code>--interlineado-texto</code></td><td>1.2 / 1.6</td></tr>
+            <tr><td><code>--separacion-letras-chica</code> / <code>--separacion-letras</code></td><td>0.02em / 0.04em</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="doc-subtitulo">Espaciado</h3>
+        <ul class="escala-espacios" role="list">
+          <li class="escala-espacios__item"><span class="muestra-espacio muestra-espacio--xs"></span><p class="muestra__nombre"><code>--espacio-xs</code> · 4px</p></li>
+          <li class="escala-espacios__item"><span class="muestra-espacio muestra-espacio--sm"></span><p class="muestra__nombre"><code>--espacio-sm</code> · 8px</p></li>
+          <li class="escala-espacios__item"><span class="muestra-espacio muestra-espacio--md"></span><p class="muestra__nombre"><code>--espacio-md</code> · 16px</p></li>
+          <li class="escala-espacios__item"><span class="muestra-espacio muestra-espacio--lg"></span><p class="muestra__nombre"><code>--espacio-lg</code> · 32px</p></li>
+        </ul>
+
+        <h3 class="doc-subtitulo">Grilla</h3>
+        <p class="doc-texto"><code>--columnas</code> vale 4 en celular, 8 en tablet y 12 en desktop. Esta grilla de ejemplo usa las mismas variables: si achicás la ventana, pasa de 12 a 8 y a 4 columnas.</p>
+        <div class="doc-grilla grilla" aria-hidden="true">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+          <span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= D) INVENTARIO DE COMPONENTES ================= -->
+    <section class="doc-seccion" id="componentes" aria-labelledby="titulo-componentes">
+      <div class="contenedor grilla">
+        <h2 class="titulo-seccion" id="titulo-componentes">d) Inventario de componentes</h2>
+
+        <h3 class="doc-subtitulo">Átomos</h3>
+        <ul class="muestras" role="list">
+          <li class="muestra">
+            <div class="muestra__visual">
+              <span class="btn">Conocé más</span>
+              <span class="btn btn--oscuro">Consultar</span>
+            </div>
+            <p class="muestra__nombre">Botón · <code>.btn</code>, <code>.btn--oscuro</code></p>
+          </li>
+          <li class="muestra">
+            <div class="muestra__visual muestra__visual--oscuro">
+              <span class="btn btn--contorno">Asociate</span>
+            </div>
+            <p class="muestra__nombre">Botón sobre fondo azul · <code>.btn--contorno</code></p>
+          </li>
+          <li class="muestra">
+            <div class="muestra__visual">
+              <span class="etiqueta etiqueta--destacada">Fútbol</span>
+              <span class="etiqueta etiqueta--suave">Cultura</span>
+              <span class="etiqueta etiqueta--oscura">Eventos</span>
+            </div>
+            <p class="muestra__nombre">Etiqueta · <code>.etiqueta</code> y sus variantes</p>
+          </li>
+          <li class="muestra">
+            <div class="muestra__visual">
+              <img class="icono" src="img/pelota.svg" alt="" width="24" height="24">
+              <img class="icono" src="img/musica.svg" alt="" width="24" height="24">
+              <img class="icono" src="img/calendario.svg" alt="" width="24" height="24">
+              <img class="icono" src="img/personas.svg" alt="" width="24" height="24">
+              <img class="icono" src="img/ubicacion.svg" alt="" width="24" height="24">
+            </div>
+            <p class="muestra__nombre">Ícono · <code>.icono</code></p>
+          </li>
+          <li class="muestra">
+            <div class="muestra__visual">
+              <p class="titulo-seccion">Noticias</p>
+            </div>
+            <p class="muestra__nombre">Título de sección · <code>.titulo-seccion</code></p>
+          </li>
+          <li class="muestra">
+            <img class="imagen muestra__imagen" src="img/futbolfemenino.jpg" alt="Plantel de fútbol femenino del club en la cancha" width="387" height="516">
+            <p class="muestra__nombre">Imagen · <code>.imagen</code></p>
+          </li>
+        </ul>
+
+        <h3 class="doc-subtitulo">Moléculas</h3>
+        <ul class="muestras muestras--anchas" role="list">
+          <li class="muestra">
+            <div class="muestra__componente muestra__componente--actividad">
+              <article class="card-actividad">
+                <img class="icono card-actividad__icono" src="img/pelota.svg" alt="" width="24" height="24">
+                <h4 class="card-actividad__titulo">Fútbol</h4>
+                <p class="card-actividad__texto">Escuelita y 29 categorías masculinas, escuelita y 6 femeninas: de los 4 a los 60 años.</p>
+                <a class="btn btn--oscuro card-actividad__accion" href="index.html#futbol">Ver categorías</a>
+              </article>
+            </div>
+            <p class="muestra__nombre">Tarjeta de actividad · <code>.card-actividad</code></p>
+          </li>
+          <li class="muestra">
+            <div class="muestra__componente muestra__componente--noticia">
+              <article class="card-noticia">
+                <img class="card-noticia__imagen imagen" src="img/futbolinfantil.jpg" alt="Chicos del fútbol infantil reunidos en la cancha" width="387" height="516">
+                <div class="card-noticia__cuerpo">
+                  <p class="etiqueta etiqueta--destacada">Fútbol</p>
+                  <h4 class="card-noticia__titulo"><a href="index.html#noticias">Última fecha del Torneo Clausura 2026: una jornada en familia y con respeto</a></h4>
+                </div>
+              </article>
+            </div>
+            <p class="muestra__nombre">Tarjeta de noticia · <code>.card-noticia</code></p>
+          </li>
+          <li class="muestra">
+            <div class="muestra__visual muestra__visual--oscuro">
+              <a class="item-nav" href="index.html#futbol">Fútbol</a>
+              <a class="item-nav" href="index.html#noticias">Noticias</a>
+            </div>
+            <p class="muestra__nombre">Ítem de navegación · <code>.item-nav</code> (la línea amarilla aparece al pasar el mouse)</p>
+          </li>
+        </ul>
+
+        <h3 class="doc-subtitulo">Organismos</h3>
+        <p class="doc-texto">El encabezado (<code>.header</code>) y el pie (<code>.footer</code>) son los de esta misma página. La portada (<code>.hero</code>), la <a href="index.html#institucion">sección institucional</a> (<code>.seccion-institucional</code>) y la <a href="index.html#contacto">sección de contacto</a> (<code>.seccion-contacto</code>) están en la página de inicio. Esta es la grilla de actividades (<code>.grilla-actividades</code>):</p>
+
+        <ul class="grilla-actividades grilla" role="list">
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/pelota.svg" alt="" width="24" height="24">
+              <h4 class="card-actividad__titulo">Fútbol</h4>
+              <p class="card-actividad__texto">Escuelita y 29 categorías masculinas, escuelita y 6 femeninas: de los 4 a los 60 años.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="index.html#futbol">Ver categorías</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/musica.svg" alt="" width="24" height="24">
+              <h4 class="card-actividad__titulo">Cultura</h4>
+              <p class="card-actividad__texto">En la Casona Cultural: teatro, canto, coro, guitarra, piano, fotografía y ajedrez.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="index.html#actividades">Ver en el sitio</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/calendario.svg" alt="" width="24" height="24">
+              <h4 class="card-actividad__titulo">Bailes y eventos</h4>
+              <p class="card-actividad__texto">Tango, folklore y danza, con la tradición de los bailes que llenaron el club entre 1948 y 1955.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="index.html#actividades">Ver en el sitio</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/personas.svg" alt="" width="24" height="24">
+              <h4 class="card-actividad__titulo">Más actividades</h4>
+              <p class="card-actividad__texto">Taekwondo, zumba, pilates, yoga, corte y confección y el centro de jubilados.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="index.html#actividades">Ver en el sitio</a>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ================= E) DECISIONES TÉCNICAS ================= -->
+    <section class="doc-seccion" id="decisiones" aria-labelledby="titulo-decisiones">
+      <div class="contenedor grilla">
+        <h2 class="titulo-seccion" id="titulo-decisiones">e) Decisiones técnicas</h2>
+
+        <div class="doc-parrafos">
+          <p><strong>La grilla principal.</strong> La estructura se arma con CSS Grid en dos niveles. El <code>body</code> reparte encabezado, contenido y pie en tres filas con <code>grid-template-rows</code> (<code>auto 1fr auto</code>) y el <code>main</code> apila las secciones. Adentro de cada sección, la clase <code>.grilla</code> crea la grilla de la Etapa 2 con <code>repeat()</code> y la variable <code>--columnas</code>: las media queries solo cambian esa variable (4, 8 o 12) y cuántas columnas ocupa cada bloque. Flexbox se usa únicamente dentro de los componentes, como en los botones o la barra de navegación.</p>
+
+          <p><strong>Container queries.</strong> Las usa la tarjeta de actividad (<code>.card-actividad</code>): cada ítem de la grilla es un contenedor, y la tarjeta cambia según su propio ancho, no el de la pantalla. Si mide menos de 320px, el ícono va arriba; si mide más, va al costado. Su variante con foto, en Fútbol, pone la foto arriba o a la izquierda según si la tarjeta pasa los 512px. Las elegimos porque la misma tarjeta aparece en columnas de distinto ancho en la misma pantalla, algo que una media query no puede resolver. También usan container queries la tarjeta de noticia y el formulario.</p>
+
+          <p><strong>Lo más difícil.</strong> Que fotos de tamaños y proporciones distintas se vieran bien en tarjetas que tienen que quedar parejas. Las fotos verticales, como la del aniversario, estiraban la tarjeta de noticias al doble de alto. Lo resolvimos con <code>contain: size</code>, que hace que la tarjeta tome el alto del texto y no el de la foto, y con <code>object-fit: cover</code>, que recorta la foto sin deformarla. En las tarjetas de Fútbol, <code>object-position</code> en <code>center 65%</code> corre el recorte para no cortar a las personas. Además, algunas fotos son chicas y se pixelan cuando se agrandan.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="footer">
+    <div class="contenedor grilla">
+
+      <div class="footer__marca">
+        <img src="img/logo.jpg" alt="Escudo del Argentino Juvenil Club" width="88" height="86">
+        <p><strong>Argentino Juvenil Club</strong><br>Fundado el 10 de febrero de 1946<br>City Bell, La Plata, Buenos Aires</p>
+      </div>
+
+      <nav class="footer__bloque footer__bloque--secciones" aria-labelledby="titulo-footer-secciones">
+        <h2 id="titulo-footer-secciones">Secciones</h2>
+        <ul role="list">
+          <li><a href="index.html#institucion">Institución</a></li>
+          <li><a href="index.html#actividades">Actividades</a></li>
+          <li><a href="index.html#futbol">Fútbol</a></li>
+          <li><a href="index.html#noticias">Noticias</a></li>
+          <li><a href="index.html#asociate">Asociate</a></li>
+          <li><a href="documentacion.html">Documentación</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__bloque footer__bloque--redes">
+        <h2>Seguinos</h2>
+        <ul role="list">
+          <li><a href="https://www.instagram.com/argjuvenil/">Instagram: argjuvenil</a></li>
+          <li><a href="https://www.facebook.com/164370013660282/">Facebook: Argentino juvenil club</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__bloque footer__bloque--contacto">
+        <h2>Contacto</h2>
+        <address>
+          <ul role="list">
+            <li><img class="icono" src="img/mail.svg" alt="" width="24" height="24"> <a href="mailto:secretaria@argentinojuvenil.club">secretaria@argentinojuvenil.club</a></li>
+            <li><img class="icono" src="img/telefono.svg" alt="" width="24" height="24"> 221 506-8716</li>
+            <li><img class="icono" src="img/reloj.svg" alt="" width="24" height="24"> Lunes a viernes de 9 a 21 h</li>
+          </ul>
+        </address>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

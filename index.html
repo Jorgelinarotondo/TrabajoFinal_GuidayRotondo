@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Argentino Juvenil Club · 80 años de City Bell</title>
+  <meta name="description" content="Argentino Juvenil Club: deporte, cultura y comunidad en City Bell desde 1946. Fútbol infantil, juvenil, femenino y masculino, actividades, noticias y contacto.">
+  <link rel="icon" href="img/escudo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@500;700&display=swap">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= ENCABEZADO (.header) ================= -->
+  <header class="header">
+    <div class="header__interior contenedor">
+      <a class="header__marca" href="#inicio">
+        <img class="header__escudo" src="img/logo.jpg" alt="" width="56" height="55">
+        <span class="header__nombre">Argentino Juvenil Club</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <ul class="header__lista">
+          <li><a class="item-nav" href="#institucion">Institución</a></li>
+          <li><a class="item-nav" href="#actividades">Actividades</a></li>
+          <li><a class="item-nav" href="#futbol">Fútbol</a></li>
+          <li><a class="item-nav" href="#noticias">Noticias</a></li>
+          <li><a class="item-nav" href="#contacto">Contacto</a></li>
+          <li><a class="item-nav" href="documentacion.html">Documentación</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn header__accion" href="#asociate">Asociate</a>
+    </div>
+  </header>
+
+
+  <main id="contenido">
+
+    <!-- ================= PORTADA (.hero) ================= -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-portada">
+      <!-- CARRUSEL: una fila de fotos que se desliza de costado. -->
+      <div class="hero__imagen">
+        <div class="carrusel">
+          <div class="carrusel__foto" id="foto-1">
+            <img src="img/carrusel-1.webp" alt="Chico de espaldas con la camiseta del Argentino Juvenil">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-7" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-2" aria-label="Foto siguiente">›</a>
+          </div>
+          <div class="carrusel__foto" id="foto-2">
+            <img src="img/carrusel-2.jpg" alt="Patio y edificio de la sede social del club">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-1" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-3" aria-label="Foto siguiente">›</a>
+          </div>
+          <div class="carrusel__foto" id="foto-3">
+            <img src="img/carrusel-3.webp" alt="Edificio del predio con el escudo del club, frente a la cancha">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-2" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-4" aria-label="Foto siguiente">›</a>
+          </div>
+          <div class="carrusel__foto" id="foto-4">
+            <img src="img/carrusel-4.jpg" alt="Chicos del club festejando en la cancha">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-3" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-5" aria-label="Foto siguiente">›</a>
+          </div>
+          <div class="carrusel__foto" id="foto-5">
+            <img src="img/carrusel-5.jpg" alt="Chicos saludándose durante un partido de fútbol infantil">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-4" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-6" aria-label="Foto siguiente">›</a>
+          </div>
+          <div class="carrusel__foto" id="foto-6">
+            <img src="img/carrusel-6.jpg" alt="Plantel de mayores del club en la cancha">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-5" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-7" aria-label="Foto siguiente">›</a>
+          </div>
+          <div class="carrusel__foto" id="foto-7">
+            <img src="img/carrusel-7.jpg" alt="Partido en la cancha del club">
+            <a class="carrusel__flecha carrusel__flecha--anterior" href="#foto-6" aria-label="Foto anterior">‹</a>
+            <a class="carrusel__flecha carrusel__flecha--siguiente" href="#foto-1" aria-label="Foto siguiente">›</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__contenido contenedor">
+        <p class="etiqueta etiqueta--destacada">80 años · 1946–2026</p>
+        <h1 class="hero__titulo" id="titulo-portada">Argentino Juvenil Club</h1>
+        <p class="hero__bajada">Deporte, cultura y comunidad en City Bell desde 1946.</p>
+        <div class="hero__acciones">
+          <a class="btn" href="#institucion">Conocé más</a>
+          <a class="btn btn--contorno" href="#asociate">Asociate</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= SECCIÓN INSTITUCIONAL  ================= -->
+    <section class="seccion-institucional" id="institucion" aria-labelledby="titulo-institucion">
+      <div class="contenedor grilla">
+
+        <article class="seccion-institucional__historia">
+          <h2 class="titulo-seccion" id="titulo-institucion">Nuestra historia</h2>
+          <p>El club nació el 10 de febrero de 1946, fundado por vecinos de City Bell en la esquina de Cantilo y 19. Conservó las siglas A.J.C. de la Asociación de Jóvenes Cristianos que funcionaba ahí desde 1943.</p>
+          <p>Se hizo conocido por sus bailes de 1948 a 1955, por su fútbol infantil y por ser, en 2013, el primer club de La Plata con escuela de fútbol para chicas. En 2026 cumplió 80 años.</p>
+        </article>
+
+        <aside class="seccion-institucional__cifras" aria-labelledby="titulo-cifras">
+          <h3 id="titulo-cifras">El club en números</h3>
+          <dl class="cifras">
+            <div class="cifras__item">
+              <dt>Año de fundación</dt>
+              <dd>1946</dd>
+            </div>
+            <div class="cifras__item">
+              <dt>Personas por semana</dt>
+              <dd>+800</dd>
+            </div>
+            <div class="cifras__item">
+              <dt>Juegan al fútbol</dt>
+              <dd>+600</dd>
+            </div>
+            <div class="cifras__item">
+              <dt>Actividades en la sede</dt>
+              <dd>+20</dd>
+            </div>
+          </dl>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- ================= GRILLA DE ACTIVIDADES (.grilla-actividades) ================= -->
+    <section class="seccion-actividades" id="actividades" aria-labelledby="titulo-actividades">
+      <div class="contenedor grilla">
+
+        <header class="encabezado-seccion">
+          <h2 class="titulo-seccion" id="titulo-actividades">Actividades</h2>
+          <p>Más de 800 personas participan cada semana de nuestras propuestas, entre la sede de Cantilo y 19, el campo de deportes de 460 y 18 y el predio de 21A.</p>
+        </header>
+
+        <ul class="grilla-actividades grilla" role="list">
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/pelota.svg" alt="" width="24" height="24">
+              <h3 class="card-actividad__titulo">Fútbol</h3>
+              <p class="card-actividad__texto">Escuelita y 29 categorías masculinas, escuelita y 6 femeninas: de los 4 a los 60 años.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#futbol">Ver categorías</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/musica.svg" alt="" width="24" height="24">
+              <h3 class="card-actividad__titulo">Cultura</h3>
+              <p class="card-actividad__texto">En la Casona Cultural: teatro, canto, coro, guitarra, piano, fotografía y ajedrez.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#contacto">Consultar</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/calendario.svg" alt="" width="24" height="24">
+              <h3 class="card-actividad__titulo">Bailes y eventos</h3>
+              <p class="card-actividad__texto">Tango, folklore y danza, con la tradición de los bailes que llenaron el club entre 1948 y 1955.</p>
+              <button class="btn btn--oscuro card-actividad__accion" type="button" popovertarget="ventana-bailes">Ver bailes</button>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad">
+              <img class="icono card-actividad__icono" src="img/personas.svg" alt="" width="24" height="24">
+              <h3 class="card-actividad__titulo">Más actividades</h3>
+              <p class="card-actividad__texto">Taekwondo, zumba, pilates, yoga, corte y confección y el centro de jubilados.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#contacto">Consultar</a>
+            </article>
+          </li>
+        </ul>
+
+        <!-- VENTANA DE BAILES: la abre el botón "Ver bailes" (popovertarget="ventana-bailes") -->
+
+        <div class="ventana" id="ventana-bailes" popover>
+          <div class="ventana__encabezado">
+            <h3 class="titulo-seccion">Bailes y danzas</h3>
+            <button class="ventana__cerrar" type="button" popovertarget="ventana-bailes" popovertargetaction="hide" aria-label="Cerrar">×</button>
+          </div>
+
+          <ul class="lista-bailes" role="list">
+            <li class="lista-bailes__item">
+              <h4>Danza afroperuana</h4>
+              <p>Nivel inicial: no hace falta experiencia previa. Con la profe Celeste Antonioli.</p>
+              <p class="lista-bailes__dato">Martes de 19 a 20:30 · Inscripción: <a href="tel:+542215407380">221 540-7380</a></p>
+            </li>
+            <li class="lista-bailes__item">
+              <h4>Danzas circulares</h4>
+              <p>Se baila en ronda, al aire libre, en el jardín del club.</p>
+              <p class="lista-bailes__dato">Martes a las 15:30</p>
+            </li>
+            <li class="lista-bailes__item">
+              <h4>Danza folclórica</h4>
+              <p>Un espacio para aprender a bailar, con actividades recreativas.</p>
+              <p class="lista-bailes__dato">Actividad gratuita</p>
+            </li>
+            <li class="lista-bailes__item">
+              <h4>Tango, zumba y más</h4>
+              <p>En la sede también hay tango y zumba, y el club suma talleres como country line dance y rock and roll.</p>
+              <p class="lista-bailes__dato">Consultá días y horarios en la sede</p>
+            </li>
+          </ul>
+
+          <p class="ventana__nota">Los días y horarios pueden cambiar durante el año. Consultá antes de ir.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= FÚTBOL ================= -->
+  
+    <section class="seccion-futbol" id="futbol" aria-labelledby="titulo-futbol">
+      <div class="contenedor grilla">
+
+        <header class="encabezado-seccion">
+          <h2 class="titulo-seccion" id="titulo-futbol">Fútbol</h2>
+          <p>Más de 600 personas juegan al fútbol en el club, de los 4 a los 60 años, y más de 150 son chicas. En 1994 el fútbol infantil terminó primero en la tabla general de A.PLA.F.I. con 110 puntos.</p>
+        </header>
+
+        <ul class="grilla-futbol grilla" role="list">
+          <li class="grilla-actividades__item">
+            <article class="card-actividad card-actividad--foto">
+              <img class="card-actividad__foto" src="img/futbolinfantil.jpg" alt="Chicos del fútbol infantil con su entrenador en la cancha" width="387" height="516">
+              <h3 class="card-actividad__titulo">Infantil</h3>
+              <p class="card-actividad__texto">La cancha de 21A es de los más chicos desde fines de los ochenta. El club fue cofundador de A.PLA.F.I., la liga de fútbol infantil de La Plata.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#contacto">Consultar horarios</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad card-actividad--foto">
+              <img class="card-actividad__foto" src="img/futboljuvenil.jpg" alt="Jugadores juveniles del club festejando en la cancha" width="245" height="206">
+              <h3 class="card-actividad__titulo">Juvenil</h3>
+              <p class="card-actividad__texto">Juegan la Liga Amateur Platense, donde el club compite con nombre propio desde 2013.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#contacto">Consultar horarios</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad card-actividad--foto">
+              <img class="card-actividad__foto" src="img/futbolfemenino.jpg" alt="Plantel de fútbol femenino del club en la cancha" width="387" height="516">
+              <h3 class="card-actividad__titulo">Femenino</h3>
+              <p class="card-actividad__texto">En 2013 fuimos el primer club de La Plata en armar una escuela de fútbol para chicas. Hoy hay escuelita y 6 categorías.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#contacto">Consultar horarios</a>
+            </article>
+          </li>
+          <li class="grilla-actividades__item">
+            <article class="card-actividad card-actividad--foto">
+              <img class="card-actividad__foto" src="img/futbolmasculino.jpg" alt="Plantel masculino del club frente al edificio del predio" width="633" height="484">
+              <h3 class="card-actividad__titulo">Masculino</h3>
+              <p class="card-actividad__texto">Escuelita y 29 categorías, de los 4 a los 60 años. El campo de 460 y 18 tiene tres canchas de 11 y dos de 7.</p>
+              <a class="btn btn--oscuro card-actividad__accion" href="#contacto">Consultar horarios</a>
+            </article>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- ================= NOTICIAS ================= -->
+    <section class="seccion-noticias" id="noticias" aria-labelledby="titulo-noticias">
+      <div class="contenedor grilla">
+
+        <header class="encabezado-seccion">
+          <h2 class="titulo-seccion" id="titulo-noticias">Noticias</h2>
+          <p>Eventos y novedades del club.</p>
+        </header>
+
+        <ul class="lista-noticias grilla" role="list">
+          <li class="lista-noticias__item lista-noticias__item--destacada">
+            <article class="card-noticia">
+              <img class="card-noticia__imagen imagen" src="img/aniversario.jpg" alt="Escudo del club con el logo de los 80 años" width="335" height="597">
+              <div class="card-noticia__cuerpo">
+                <p class="etiqueta etiqueta--oscura">Eventos</p>
+                <h3 class="card-noticia__titulo"><a href="#noticias">80 años de Argentino Juvenil</a></h3>
+                <time class="card-noticia__fecha" datetime="2026-02-10">10 de febrero de 2026</time>
+                <p class="card-noticia__resumen">Nació en 1946 en la casa de la Asociación de Jóvenes Cristianos y hoy reúne a más de 800 personas por semana en tres lugares de City Bell.</p>
+              </div>
+            </article>
+          </li>
+          <li class="lista-noticias__item">
+            <article class="card-noticia">
+              <img class="card-noticia__imagen imagen" src="img/futbolinfantil.jpg" alt="Chicos del fútbol infantil reunidos en la cancha" width="387" height="516">
+              <div class="card-noticia__cuerpo">
+                <p class="etiqueta etiqueta--destacada">Fútbol</p>
+                <h3 class="card-noticia__titulo"><a href="#noticias">Última fecha del Torneo Clausura 2026: una jornada en familia y con respeto</a></h3>
+              </div>
+            </article>
+          </li>
+          <li class="lista-noticias__item">
+            <article class="card-noticia">
+              <img class="card-noticia__imagen imagen" src="img/baile.jpg" alt="Clase de baile en el salón del club" width="335" height="597">
+              <div class="card-noticia__cuerpo">
+                <p class="etiqueta etiqueta--suave">Cultura</p>
+                <h3 class="card-noticia__titulo"><a href="#noticias">La Casona Cultural ya tiene más de veinte actividades</a></h3>
+              </div>
+            </article>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- ================= ASOCIATE ================= -->
+    <section class="seccion-asociate" id="asociate" aria-labelledby="titulo-asociate">
+      <div class="contenedor grilla">
+
+        <div class="seccion-asociate__texto">
+          <h2 class="titulo-seccion" id="titulo-asociate">Sumate al club</h2>
+          <p>Ser socio es ser parte de una comunidad con 80 años de historia. Podés asociarte o anotarte en una actividad en tres pasos.</p>
+          <a class="btn btn--oscuro" href="#contacto">Quiero asociarme</a>
+        </div>
+
+        <ol class="pasos" role="list">
+          <li class="pasos__item">
+            <h3>Acercate a la sede</h3>
+            <p>Te contamos las actividades, los días y los horarios.</p>
+          </li>
+          <li class="pasos__item">
+            <h3>Completá la ficha</h3>
+            <p>Con tus datos personales y, para las actividades deportivas, el apto médico.</p>
+          </li>
+          <li class="pasos__item">
+            <h3>Empezá a participar</h3>
+            <p>Elegí tu actividad y sumate a la vida del club.</p>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECCIÓN DE CONTACTO ================= -->
+    <section class="seccion-contacto" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contenedor grilla">
+
+        <div class="seccion-contacto__info">
+          <h2 class="titulo-seccion" id="titulo-contacto">Contactanos</h2>
+          <p>¿Querés sumarte, hacer una consulta o conocer los horarios? Escribinos o acercate a cualquiera de nuestras sedes.</p>
+
+          <h3>Nuestras sedes</h3>
+          <ul class="sedes" role="list">
+            <li class="sedes__item">
+              <img class="icono" src="img/ubicacion.svg" alt="" width="24" height="24">
+              <p><strong>Sede social y Casona Cultural</strong><br>19 e/ 473 Bis y Cantilo (473) 1896 City Bell, Argentina</p>
+            </li>
+            <li class="sedes__item">
+              <img class="icono" src="img/ubicacion.svg" alt="" width="24" height="24">
+              <p><strong>Campo de deportes</strong><br>Calle 460 y 18, City Bell</p>
+            </li>
+            <li class="sedes__item">
+              <img class="icono" src="img/ubicacion.svg" alt="" width="24" height="24">
+              <p><strong>Predio de fútbol infantil</strong><br>Calle 21A entre 464 y 465, City Bell</p>
+            </li>
+          </ul>
+
+          <h3>Horario de atención</h3>
+          
+          <dl class="horarios">
+            <dt>Lunes a viernes</dt>
+            <dd>9 a 21 h</dd>
+            <dt>Sábados y domingos</dt>
+            <dd class="horarios__cerrado">Cerrado</dd>
+          </dl>
+        </div>
+
+        <div class="seccion-contacto__formulario">
+          <form class="form-contacto" action="#">
+            <div class="form-contacto__campos">
+              <div class="form-contacto__campo">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-contacto__campo">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-contacto__campo form-contacto__campo--ancho">
+                <label for="motivo">¿Sobre qué querés consultar?</label>
+                <select id="motivo" name="motivo">
+                  <option>Fútbol</option>
+                  <option>Otras actividades</option>
+                  <option>Quiero asociarme</option>
+                  <option>Otro tema</option>
+                </select>
+              </div>
+              <div class="form-contacto__campo form-contacto__campo--ancho">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+              </div>
+            </div>
+            <button class="btn btn--oscuro form-contacto__enviar" type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="footer">
+    <div class="contenedor grilla">
+
+      <div class="footer__marca">
+        <img src="img/logo.jpg" alt="Escudo del Argentino Juvenil Club" width="88" height="86">
+        <p><strong>Argentino Juvenil Club</strong><br>Fundado el 10 de febrero de 1946<br>City Bell, La Plata, Buenos Aires</p>
+      </div>
+
+      <nav class="footer__bloque footer__bloque--secciones" aria-labelledby="titulo-footer-secciones">
+        <h2 id="titulo-footer-secciones">Secciones</h2>
+        <ul role="list">
+          <li><a href="#institucion">Institución</a></li>
+          <li><a href="#actividades">Actividades</a></li>
+          <li><a href="#futbol">Fútbol</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#asociate">Asociate</a></li>
+          <li><a href="documentacion.html">Documentación</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__bloque footer__bloque--redes">
+        <h2>Seguinos</h2>
+        <ul role="list">
+          <li><a href="https://www.instagram.com/argjuvenil/">Instagram: argjuvenil</a></li>
+          <li><a href="https://www.facebook.com/164370013660282/">Facebook: Argentino juvenil club</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__bloque footer__bloque--contacto">
+        <h2>Contacto</h2>
+        <address>
+          <ul role="list">
+            <li><img class="icono" src="img/mail.svg" alt="" width="24" height="24"> <a href="mailto:secretaria@argentinojuvenil.club">secretaria@argentinojuvenil.club</a></li>
+            <li><img class="icono" src="img/telefono.svg" alt="" width="24" height="24"> 221 506-8716</li>
+            <li><img class="icono" src="img/reloj.svg" alt="" width="24" height="24"> Lunes a viernes de 9 a 21 h</li>
+          </ul>
+        </address>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT DEL CARRUSEL =================. -->
+  <script>
+    const carrusel = document.querySelector('.carrusel');
+    const cantidadDeFotos = carrusel.children.length;   
+    const segundos = 5;                                  
+
+    let temporizador;
+
+    function pasarALaSiguiente() {
+      const fotoActual = Math.round(carrusel.scrollLeft / carrusel.clientWidth); 
+      const siguiente = (fotoActual + 1) % cantidadDeFotos;
+      carrusel.scrollTo({ left: siguiente * carrusel.clientWidth });
+    }
+
+    function arrancar() {
+      clearInterval(temporizador);
+      temporizador = setInterval(pasarALaSiguiente, segundos * 1000);
+    }
+
+    function frenar() {
+      clearInterval(temporizador);
+    }
+    const prefiereMenosMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!prefiereMenosMovimiento) {
+      arrancar();
+      carrusel.addEventListener('mouseenter', frenar);
+      carrusel.addEventListener('mouseleave', arrancar);
+      carrusel.addEventListener('click', arrancar);
+    }
+  </script>
+
+</body>
+</html>
